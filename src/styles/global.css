@@ -462,7 +462,8 @@ section[id] {
 .hero-eyebrow {
   display: flex;
   align-items: center;
-  gap: 0.9rem;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
   margin-bottom: 1.5rem;
 }
 
@@ -550,7 +551,7 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: center top;
   animation: heroReveal 0.85s var(--ease-luxury) both;
 }
 
@@ -648,7 +649,7 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 15%;
+  object-position: center top;
   transition: transform var(--dur-slow) var(--ease-luxury);
 }
 
@@ -866,7 +867,7 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 12%;
+  object-position: center top;
   transition: transform var(--dur-slow) var(--ease-luxury);
 }
 
@@ -1117,6 +1118,7 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center top;
 }
 
 .atelier-story-copy h2 {
@@ -1415,7 +1417,7 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 12%;
+  object-position: center top;
 }
 
 .modal-thumbs {

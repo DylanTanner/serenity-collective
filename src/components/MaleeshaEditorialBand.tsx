@@ -29,9 +29,9 @@ export function MaleeshaEditorialBand({
             <h2 id="maleesha-heading">Serenity by Maleesha</h2>
             <div className="italic-sub">Romantic Minimalism — The Coastal Resort Edit</div>
             <p>
-              A sun-kissed sister capsule of azure botanical corset sets, blush rose lace-trimmed
-              slips, and crisp ivory cross-wrap resort separates—crafted to order with personal fit
-              guidance.
+              A sun-kissed sister capsule featuring our Floral Cami Top &amp; Corset Skirt, Floral
+              Split Thigh Cami Dress, and White Twist Front Strap Top—crafted to order with personal
+              fit guidance.
             </p>
             <div>
               <a href="#contact" className="btn btn-outline">
@@ -44,7 +44,7 @@ export function MaleeshaEditorialBand({
           <div className="maleesha-banner-media">
             <img
               src="/images/maleesha-azure-full.jpg"
-              alt="Serenity by Maleesha — Azure Botanical Corset & Slit Mini Set"
+              alt="Serenity by Maleesha — Floral Cami Top & Corset Skirt"
               loading="lazy"
             />
           </div>

@@ -87,7 +87,7 @@ export function buildPieceMailtoLink(product: Product, size: string, customNote?
 
 export const PRODUCTS: Product[] = [
   /* =========================================================
-     SECTION 01 — SERENITY BY GAYATHRI DIAS (13 PIECES)
+     SECTION 01 — SERENITY BY GAYATHRI DIAS (16 PIECES)
      ========================================================= */
   {
     id: 'gd-champagne-zari-set',
@@ -105,8 +105,8 @@ export const PRODUCTS: Product[] = [
     image: '/images/prod-champagne-zari.jpg',
     gallery: [
       '/images/prod-champagne-zari.jpg',
-      '/images/atelier-zari-macro.jpg',
       '/images/hero-gayathri.jpg',
+      '/images/prod-champagne-zari-flatlay.jpg',
     ],
     description:
       'Our flagship campaign silhouette. Cut from luminous champagne silk-linen and accented with bold woven metallic antique-gold zari stripes across the hem and wide cuffs, paired with coordinated relaxed trousers.',
@@ -133,7 +133,7 @@ export const PRODUCTS: Product[] = [
     silhouette: 'Collared Draped Kaftan & Wide-Leg Trousers',
     badge: 'Atelier Favorite',
     image: '/images/prod-tissue-gold.jpg',
-    gallery: ['/images/prod-tissue-gold.jpg', '/images/atelier-zari-macro.jpg'],
+    gallery: ['/images/prod-tissue-gold.jpg'],
     description:
       'Spun from featherlight shimmering champagne-gold tissue silk with an architectural shirt collar and woven silver-gold botanical jacquard trim, styled with matching fluid wide-leg gold trousers.',
     craftNotes: [
@@ -159,7 +159,7 @@ export const PRODUCTS: Product[] = [
     silhouette: 'Butterfly Kaftan & Gold-Hemmed Trousers',
     badge: 'New Arrival',
     image: '/images/prod-ivory-gold-set.jpg',
-    gallery: ['/images/prod-ivory-gold-set.jpg', '/images/atelier-zari-macro.jpg'],
+    gallery: ['/images/prod-ivory-gold-set.jpg', '/images/prod-ivory-gold-seated.jpg'],
     description:
       'An understated heirloom study in warm ivory silk-satin framed with crisp metallic antique-gold woven borders along the V-collar, sweeping drape edges, and coordinated elasticated satin trousers.',
     craftNotes: [
@@ -185,7 +185,7 @@ export const PRODUCTS: Product[] = [
     silhouette: 'Three-Quarter Asymmetric Kaftan',
     badge: 'Limited Edition',
     image: '/images/prod-emerald-tassel.jpg',
-    gallery: ['/images/prod-emerald-tassel.jpg'],
+    gallery: ['/images/prod-emerald-tassel.jpg', '/images/prod-emerald-tassel-seated.jpg'],
     description:
       'Bold architectural colorblocking meets fluid motion. Vertically split in jewel-toned emerald and soft rose-mauve liquid satin, finished with handcrafted antique-gold hanging tassels along the handkerchief hem.',
     craftNotes: [
@@ -210,7 +210,7 @@ export const PRODUCTS: Product[] = [
     swatches: ['#B8860B', '#885D60', '#4A3B32'],
     silhouette: 'Three-Quarter Draped Kaftan (Optional Trouser Pairing)',
     image: '/images/prod-mustard-kaftan.jpg',
-    gallery: ['/images/prod-mustard-kaftan.jpg'],
+    gallery: ['/images/prod-mustard-kaftan.jpg', '/images/prod-mustard-kaftan-solo.jpg'],
     description:
       'Warm saffron-mustard and cocoa-mauve converge in a sweeping three-quarter satin kaftan with sculptural handkerchief corners—effortless worn solo for coastal evenings or layered over matching mocha trousers.',
     craftNotes: [
@@ -236,7 +236,7 @@ export const PRODUCTS: Product[] = [
     silhouette: 'Knee-Length Kaftan with Navy Tailored Trousers',
     badge: 'Art Edition',
     image: '/images/prod-cobalt-kaftan.jpg',
-    gallery: ['/images/prod-cobalt-kaftan.jpg'],
+    gallery: ['/images/prod-cobalt-kaftan.jpg', '/images/prod-cobalt-kaftan-hanger.jpg'],
     description:
       'A wearable canvas celebrating Sri Lankan folk artistry. Vivid royal cobalt framed by deep midnight-navy side panels illuminates a painterly village and blooming botanical tree motif across the lower silhouette.',
     craftNotes: [
@@ -262,7 +262,7 @@ export const PRODUCTS: Product[] = [
     silhouette: 'Knee-Below Kaftan & Signature Trousers',
     badge: 'Indo-Chic',
     image: '/images/prod-apricot-indochic.jpg',
-    gallery: ['/images/prod-apricot-indochic.jpg'],
+    gallery: ['/images/prod-apricot-indochic.jpg', '/images/prod-apricot-indochic-detail.jpg'],
     description:
       'Soft sunlit peach-apricot cotton-silk scattered with woven golden botanical motifs and anchored by an intricate floral medallion border along the sleeves and hem, complete with signature tailored trousers.',
     craftNotes: [
@@ -287,7 +287,7 @@ export const PRODUCTS: Product[] = [
     swatches: ['#F4E6D8', '#D96459', '#B5945B'],
     silhouette: 'Full-Length Flowing Maxi Kaftan',
     image: '/images/prod-ivory-floral.jpg',
-    gallery: ['/images/prod-ivory-floral.jpg'],
+    gallery: ['/images/prod-ivory-floral.jpg', '/images/prod-ivory-floral-detail.jpg'],
     description:
       'Romantic painterly blooms scattered across luminous ivory-blush fabric, elevated with richly embroidered antique-gold botanical border trims along the cascading sleeves and full-length flowing hemline.',
     craftNotes: [
@@ -312,7 +312,7 @@ export const PRODUCTS: Product[] = [
     swatches: ['#124B36', '#B5945B', '#8A3B3B'],
     silhouette: 'Collared Full-Length Maxi Kaftan',
     image: '/images/prod-emerald-brocade.jpg',
-    gallery: ['/images/prod-emerald-brocade.jpg'],
+    gallery: ['/images/prod-emerald-brocade.jpg', '/images/prod-emerald-brocade-detail.jpg'],
     description:
       'Tailored heritage meets effortless comfort. Featuring an antique-gold and rose-motif woven brocade upper yoke, crisp shirt collar, and a fluid deep-emerald maxi skirt designed with discreet side slits and pockets.',
     craftNotes: [
@@ -337,7 +337,7 @@ export const PRODUCTS: Product[] = [
     swatches: ['#19472C', '#C95A6B', '#C9A45C'],
     silhouette: 'Short Flowing Kaftan & Metallic Gold Trousers',
     image: '/images/prod-forest-floral.jpg',
-    gallery: ['/images/prod-forest-floral.jpg'],
+    gallery: ['/images/prod-forest-floral.jpg', '/images/prod-forest-floral-seated.jpg'],
     description:
       'A festive contemporary pairing: an airy short draped kaftan in deep hunter green woven with rose-and-gold botanical crests, balanced by sleek tailored champagne-gold trousers.',
     craftNotes: [
@@ -363,7 +363,7 @@ export const PRODUCTS: Product[] = [
     silhouette: 'H-Line Straight Longline Open Overcoat',
     badge: 'Signature Layer',
     image: '/images/prod-camel-overcoat.jpg',
-    gallery: ['/images/prod-camel-overcoat.jpg'],
+    gallery: ['/images/prod-camel-overcoat.jpg', '/images/prod-camel-overcoat-detail.jpg'],
     description:
       'A commanding yet effortless everyday layering piece. Tailored in warm golden-camel with an elongated straight silhouette framed by striking royal-indigo border bands embroidered with antique gold medallions.',
     craftNotes: [
@@ -388,7 +388,7 @@ export const PRODUCTS: Product[] = [
     swatches: ['#1F1E1C', '#F7F3ED', '#8C847C'],
     silhouette: 'Full-Length Monochrome Draped Kaftan',
     image: '/images/prod-obsidian-kaftan.jpg',
-    gallery: ['/images/prod-obsidian-kaftan.jpg'],
+    gallery: ['/images/prod-obsidian-kaftan.jpg', '/images/prod-obsidian-kaftan-hanger.jpg'],
     description:
       'Timeless monochrome drama crafted for warm-weather ease. Pure obsidian-black breathable cotton printed with ivory botanical roundels and traced with crisp white contrast piping along its sweeping hem.',
     craftNotes: [
@@ -413,7 +413,7 @@ export const PRODUCTS: Product[] = [
     swatches: ['#2F2D2B', '#D9D4CC', '#181818'],
     silhouette: 'Relaxed Asymmetric Kaftan with Black Trousers',
     image: '/images/prod-noir-gingham.jpg',
-    gallery: ['/images/prod-noir-gingham.jpg'],
+    gallery: ['/images/prod-noir-gingham.jpg', '/images/prod-noir-gingham-hanger.jpg'],
     description:
       'Effortless off-duty elegance in fine charcoal-and-ivory micro-gingham cotton. Tailored with a clean slit neckline, sweeping handkerchief drape, side pockets, and coordinated dark cuffed ankle trousers.',
     craftNotes: [
@@ -509,8 +509,8 @@ export const PRODUCTS: Product[] = [
      ========================================================= */
   {
     id: 'ml-azure-floral-coord',
-    slug: 'azure-botanical-corset-mini-coord-by-maleesha',
-    name: 'Azure Botanical Corset & Slit Mini Set',
+    slug: 'floral-cami-top-and-corset-skirt-by-maleesha',
+    name: 'Floral Cami Top & Corset Skirt',
     maison: 'maleesha',
     maisonLabel: 'Serenity by Maleesha',
     category: 'Coastal Resort',
@@ -518,15 +518,15 @@ export const PRODUCTS: Product[] = [
     fabric: 'Crisp Breathable Botanical-Print Cotton Poplin',
     colorName: 'Sky Azure & Soft Ivory',
     swatches: ['#7DC4EB', '#FAF8F4', '#4B99C8'],
-    silhouette: 'Tie-Front Bustier Crop & High-Waist Slit Mini Skirt',
+    silhouette: 'Tie-Front Floral Cami Top & High-Waist Corset Mini Skirt',
     badge: 'By Maleesha',
     image: '/images/maleesha-azure-full.jpg',
     gallery: ['/images/maleesha-azure-full.jpg', '/images/maleesha-azure-detail.jpg'],
     description:
-      'Sun-drenched coastal romance in painterly sky-blue and ivory botanical toile. Features a sculpted sweetheart tie-front bustier bodice with structured straps paired with a tailored high-waist mini skirt finished with a delicate front slit.',
+      'Sun-drenched coastal romance in painterly sky-blue and ivory botanical toile. Pairs a sweetheart tie-front floral cami top with a structured high-waist corset mini skirt finished with a delicate front slit.',
     craftNotes: [
-      'Structured sweetheart bustier crop with adjustable center tie detail',
-      'Tailored high-waist botanical mini skirt with subtle front hem slit',
+      'Structured sweetheart floral cami bodice with adjustable center tie detail',
+      'Tailored high-waist corset mini skirt with subtle front hem slit',
       'Crafted from breathable warm-weather cotton poplin for island escapes',
     ],
     care: 'Cold gentle hand wash; cool steam on reverse.',
@@ -535,8 +535,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'ml-blush-toile-slip',
-    slug: 'blush-rose-toile-lace-trim-coastal-slip-midi',
-    name: 'Blush Rose Toile Lace-Trim Coastal Slip',
+    slug: 'floral-split-thigh-cami-dress-by-maleesha',
+    name: 'Floral Split Thigh Cami Dress',
     maison: 'maleesha',
     maisonLabel: 'Serenity by Maleesha',
     category: 'Coastal Resort',
@@ -544,7 +544,7 @@ export const PRODUCTS: Product[] = [
     fabric: 'Soft Woven Floral Toile with Delicate Eyelash Lace',
     colorName: 'Pastel Blush Rose & Pure Ivory',
     swatches: ['#F6B8D0', '#FCF9F6', '#E58FB1'],
-    silhouette: 'Body-Skimming Sweetheart Lace-Trim Midi Slip Dress',
+    silhouette: 'Body-Skimming Sweetheart Lace-Trim Split Thigh Cami Dress',
     badge: 'By Maleesha',
     image: '/images/maleesha-blush-side.jpg',
     gallery: [
@@ -553,11 +553,11 @@ export const PRODUCTS: Product[] = [
       '/images/maleesha-blush-back.jpg',
     ],
     description:
-      'Soft pastel rose botanicals meet effortless coastal elegance. This figure-skimming midi slip dress is framed by delicate scalloped white lace along the sweetheart bustline, slender straps, and a clean open-back profile.',
+      'Soft pastel rose botanicals meet effortless coastal allure. This figure-skimming floral split thigh cami dress is framed by delicate scalloped white lace along the sweetheart bustline, slender straps, and a clean open-back silhouette.',
     craftNotes: [
-      'Delicate white lace edging tracing the contoured sweetheart neckline',
+      'Delicate white lace edging tracing the contoured sweetheart cami neckline',
       'Slender rouleau shoulder straps with a graceful open-back coastal cut',
-      'Fluid midi length designed to move effortlessly from beachfront to sunset dinner',
+      'Fluid midi silhouette with a flattering thigh split designed for beachfront-to-dinner dressing',
     ],
     care: 'Cold gentle hand wash separately; lay flat or line dry in shade.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
@@ -565,16 +565,16 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'ml-ivory-wrap-set',
-    slug: 'ivory-cross-wrap-crop-coastal-slate-trousers',
-    name: 'Ivory Cross-Wrap Top & Slate Trouser Set',
+    slug: 'white-twist-front-strap-top-by-maleesha',
+    name: 'White Twist Front Strap Top',
     maison: 'maleesha',
     maisonLabel: 'Serenity by Maleesha',
     category: 'Coastal Resort',
     edit: 'The Coastal Resort Edit',
-    fabric: 'Sculpted Double-Layered Jersey & Fluid Coastal Twill',
-    colorName: 'Pure Chalk Ivory & Coastal Slate Blue',
+    fabric: 'Sculpted Double-Layered Cotton-Blend Jersey',
+    colorName: 'Pure Chalk White',
     swatches: ['#FFFFFF', '#485B78', '#DFE3E8'],
-    silhouette: 'Crossover Draped Crop Top & High-Waist Wide-Leg Trousers',
+    silhouette: 'Twist-Front Crossover Crop Top with Crisscross Strap Back',
     badge: 'By Maleesha',
     image: '/images/maleesha-ivory-wrap-1.jpg',
     gallery: [
@@ -583,11 +583,11 @@ export const PRODUCTS: Product[] = [
       '/images/maleesha-ivory-wrap-back.jpg',
     ],
     description:
-      'Clean coastal minimalism anchored in crisp contrast. A sculpted ivory crossover-front cropped top with wide architectural shoulder straps and crisscross back detail, styled with relaxed high-waisted slate-indigo wide-leg trousers.',
+      'Clean coastal minimalism anchored in sculptural tailoring. A crisp white twist-front cropped top featuring wide architectural straps and an open crisscross strap back—shown styled effortlessly with relaxed slate-blue coastal trousers.',
     craftNotes: [
-      'Flattering ruched cross-wrap bodice in luminous chalk ivory',
-      'Architectural crisscross strap back designed for warm-weather polish',
-      'Paired with effortless high-waist slate-blue wide-leg coastal trousers (available together or separately)',
+      'Flattering ruched twist-front bodice in crisp chalk white',
+      'Architectural wide shoulder straps crossing cleanly across an open back',
+      'Effortless standalone resort separate that pairs seamlessly with high-waist linen or coastal trousers',
     ],
     care: 'Cold gentle wash; steam lightly.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],

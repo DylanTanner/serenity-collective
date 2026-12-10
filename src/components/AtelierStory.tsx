@@ -8,15 +8,15 @@ export function AtelierStory() {
           <div className="atelier-mosaic">
             <div className="atelier-img-primary">
               <img
-                src="/images/atelier-zari-macro.jpg"
-                alt="Macro detail of hand-woven champagne silk-linen fabric with antique gold zari border"
+                src="/images/prod-champagne-zari-flatlay.jpg"
+                alt="Serenity by Gayathri Dias — Champagne silk-linen zari kaftan collar and cuff craftsmanship"
                 loading="lazy"
               />
             </div>
             <div className="atelier-img-secondary">
               <img
-                src="/images/atelier-linen-macro.jpg"
-                alt="Macro detail of soft washed organic ivory linen weave"
+                src="/images/prod-apricot-indochic-detail.jpg"
+                alt="Serenity by Gayathri Dias — Indo-Chic woven apricot and gold textile detail"
                 loading="lazy"
               />
             </div>
