@@ -1,0 +1,136 @@
+import { ArrowRight, MessageCircle } from 'lucide-react';
+import { MaisonId, buildWhatsAppOrderLink } from '../data/catalog';
+
+interface HeroProps {
+  activeMaison: MaisonId;
+  onSelectMaison: (maison: MaisonId, scrollToSection?: boolean) => void;
+  onExploreCollection: (maison: MaisonId) => void;
+}
+
+const HERO_CHAPTERS: Record<
+  MaisonId,
+  {
+    chapterNum: string;
+    eyebrowLeft: string;
+    eyebrowRight: string;
+    title: string;
+    lead: string;
+    ctaPrimary: string;
+    chapterLabel: string;
+    image: string;
+    imageAlt: string;
+    badgeOverline: string;
+    badgeTitle: string;
+  }
+> = {
+  gayathri: {
+    chapterNum: '01 / 02',
+    eyebrowLeft: 'SERENITY BY GAYATHRI DIAS',
+    eyebrowRight: 'THE INAUGURAL EDIT',
+    title: 'Elegance in Every Look.',
+    lead: 'An effortless study in fluid drape and quiet luxury. Hand-finished silk-linen kaftans, radiant zari borders, colorblock satins, and artisanal Indo-Chic silhouettes tailored from our Madiwela atelier.',
+    ctaPrimary: 'Discover the Collection',
+    chapterLabel: 'KAFTANS, SILK SETS & INDO-CHIC',
+    image: '/images/hero-gayathri.jpg',
+    imageAlt: 'Serenity by Gayathri Dias — Champagne silk-linen zari kaftan campaign portrait',
+    badgeOverline: 'Flagship Campaign Look',
+    badgeTitle: 'Champagne Silk-Linen Zari Kaftan Set',
+  },
+  maleesha: {
+    chapterNum: '02 / 02',
+    eyebrowLeft: 'SERENITY BY MALEESHA',
+    eyebrowRight: 'THE LINEN & SILK EDIT',
+    title: 'Romantic Minimalism.',
+    lead: 'Sculpted bias-cut ivory silks, washed organic linens, and sunray-pleated champagne silhouettes. Understated pieces conceived for sun-drenched shores, serene afternoons, and effortless coastal ease.',
+    ctaPrimary: 'Explore By Maleesha',
+    chapterLabel: 'WASHED LINEN & MULBERRY SILK',
+    image: '/images/hero-maleesha.jpg',
+    imageAlt: 'Serenity by Maleesha — Romantic Minimalism ivory silk campaign portrait',
+    badgeOverline: 'Sister Label Capsule',
+    badgeTitle: 'The Linen & Silk Edit',
+  },
+};
+
+export function Hero({ activeMaison, onSelectMaison, onExploreCollection }: HeroProps) {
+  const slide = HERO_CHAPTERS[activeMaison];
+  const orderHref = buildWhatsAppOrderLink(
+    `Hello Serenity Atelier, I would love to inquire about placing a private order from ${
+      activeMaison === 'gayathri' ? 'Serenity by Gayathri Dias' : 'Serenity by Maleesha'
+    }.`
+  );
+
+  return (
+    <section id="top" className="hero-section" aria-label="Featured Campaign">
+      <div className="hero-split">
+        <div className="hero-copy-col">
+          <div>
+            <div className="hero-eyebrow">
+              <span className="eyebrow eyebrow-gold">{slide.eyebrowLeft}</span>
+              <span className="editorial-rule" aria-hidden="true" />
+              <span className="eyebrow">{slide.eyebrowRight}</span>
+            </div>
+
+            <h1 className="hero-title">{slide.title}</h1>
+            <p className="hero-lead">{slide.lead}</p>
+
+            <div className="hero-actions">
+              <button
+                type="button"
+                className="btn btn-outline"
+                onClick={() => onExploreCollection(activeMaison)}
+              >
+                {slide.ctaPrimary}
+              </button>
+              <a
+                href={orderHref}
+                target="_blank"
+                rel="noreferrer"
+                className="btn-text"
+              >
+                <MessageCircle size={15} strokeWidth={1.5} />
+                Contact to Place an Order
+                <ArrowRight size={14} strokeWidth={1.5} />
+              </a>
+            </div>
+          </div>
+
+          <div className="hero-footer-meta">
+            <div className="hero-chapter">
+              <strong>{slide.chapterNum}</strong>
+              <span className="editorial-rule" aria-hidden="true" />
+              <span>{slide.chapterLabel}</span>
+            </div>
+
+            <div className="hero-controls" aria-label="Switch Campaign Chapter">
+              <button
+                type="button"
+                className={`hero-dot-btn ${activeMaison === 'gayathri' ? 'is-active' : ''}`}
+                aria-label="Show Serenity by Gayathri Dias campaign"
+                onClick={() => onSelectMaison('gayathri', false)}
+              />
+              <button
+                type="button"
+                className={`hero-dot-btn ${activeMaison === 'maleesha' ? 'is-active' : ''}`}
+                aria-label="Show Serenity by Maleesha campaign"
+                onClick={() => onSelectMaison('maleesha', false)}
+              />
+            </div>
+          </div>
+        </div>
+
+        <div className="hero-media-col">
+          <img
+            key={slide.image}
+            src={slide.image}
+            alt={slide.imageAlt}
+            className="hero-img"
+          />
+          <div className="hero-media-badge">
+            <span>{slide.badgeOverline}</span>
+            <strong>{slide.badgeTitle}</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
