@@ -54,7 +54,12 @@ export function CollectionShowcase({
           <div className="collection-breadcrumb">
             Section 01 &nbsp;/&nbsp; Serenity Collective &nbsp;/&nbsp; By Gayathri Dias
           </div>
-          <h2 id="gd-collection-title">Serenity by Gayathri Dias</h2>
+          <img
+            src="/images/serenity-logo.png"
+            alt="SERENITY by Gayathri Dias"
+            className="collection-emblem"
+          />
+          <h2 id="gd-collection-title" className="sr-only">Serenity by Gayathri Dias</h2>
           <div className="gold-divider" aria-hidden="true" />
           <p>
             A curated house of luxury kaftans, shimmering tissue-gold sets, embroidered Indo-Chic

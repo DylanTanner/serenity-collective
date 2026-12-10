@@ -713,6 +713,13 @@ section[id] {
   margin-bottom: 1rem;
 }
 
+.collection-emblem {
+  height: clamp(54px, 6vw, 76px);
+  width: auto;
+  margin: 0.35rem auto 1.15rem;
+  object-fit: contain;
+}
+
 .collection-header .gold-divider {
   width: 48px;
   height: 1px;
@@ -1632,9 +1639,8 @@ section[id] {
 }
 
 .footer-brand-logo {
-  height: 54px;
+  height: 56px;
   width: auto;
-  mix-blend-mode: multiply;
   margin-bottom: 1.15rem;
 }
 

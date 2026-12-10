@@ -12,8 +12,8 @@ export function Footer({ onSelectMaison, onSelectCategory }: FooterProps) {
         <div className="footer-grid">
           <div>
             <img
-              src="/images/serenity-logo.png"
-              alt="SERENITY by Gayathri Dias"
+              src="/images/serenity-collective-logo.png"
+              alt="SERENITY collective"
               className="footer-brand-logo"
             />
             <p className="footer-about">

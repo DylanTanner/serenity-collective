@@ -72,31 +72,23 @@ export function Header({
               {mobileOpen ? <X size={22} strokeWidth={1.5} /> : <Menu size={22} strokeWidth={1.5} />}
             </button>
 
-            {/* Centered Brand Lockup */}
+            {/* Centered Main Brand Lockup — SERENITY collective */}
             <a
               href="#top"
               className="brand-lockup"
               aria-label="Serenity Collective Home"
               onClick={() => onSelectMaison('gayathri', false)}
             >
-              {activeMaison === 'gayathri' ? (
-                <>
-                  <img
-                    src="/images/serenity-logo.png"
-                    alt="SERENITY by Gayathri Dias"
-                    className="brand-logo-img"
-                  />
-                  <span className="brand-tagline">Elegance in Every Look.</span>
-                </>
-              ) : (
-                <>
-                  <span className="brand-wordmark">
-                    SERENITY<sup>™</sup>
-                  </span>
-                  <span className="brand-sub-row">by Maleesha</span>
-                  <span className="brand-tagline">Romantic Minimalism.</span>
-                </>
-              )}
+              <img
+                src="/images/serenity-collective-logo.png"
+                alt="SERENITY collective"
+                className="brand-logo-img"
+              />
+              <span className="brand-tagline">
+                {activeMaison === 'gayathri'
+                  ? 'By Gayathri Dias · Elegance in Every Look'
+                  : 'By Maleesha · Romantic Minimalism'}
+              </span>
             </a>
 
             {/* Right Utility Nav */}
