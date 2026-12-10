@@ -6,7 +6,7 @@ export type ProductCategory =
   | 'Two-Piece Sets'
   | 'Indo-Chic'
   | 'Outerwear'
-  | 'Linen & Silk';
+  | 'Coastal Resort';
 
 export interface Product {
   id: string;
@@ -297,7 +297,7 @@ export const PRODUCTS: Product[] = [
     ],
     care: 'Dry clean only.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
-    pairWithIds: ['gd-apricot-indochic', 'gd-ivory-gold-set', 'ml-ivory-linen-maxi'],
+    pairWithIds: ['gd-apricot-indochic', 'gd-ivory-gold-set', 'ml-blush-toile-slip'],
   },
   {
     id: 'gd-emerald-brocade-maxi',
@@ -373,7 +373,7 @@ export const PRODUCTS: Product[] = [
     ],
     care: 'Dry clean only.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
-    pairWithIds: ['gd-cobalt-art-kaftan', 'gd-noir-gingham', 'ml-structured-silk-set'],
+    pairWithIds: ['gd-cobalt-art-kaftan', 'gd-noir-gingham', 'ml-ivory-wrap-set'],
   },
   {
     id: 'gd-obsidian-medallion',
@@ -398,7 +398,7 @@ export const PRODUCTS: Product[] = [
     ],
     care: 'Gentle cold machine or hand wash. Line dry in shade.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
-    pairWithIds: ['gd-noir-gingham', 'gd-cobalt-art-kaftan', 'ml-ivory-linen-maxi'],
+    pairWithIds: ['gd-noir-gingham', 'gd-cobalt-art-kaftan', 'ml-azure-floral-coord'],
   },
   {
     id: 'gd-noir-gingham',
@@ -423,7 +423,7 @@ export const PRODUCTS: Product[] = [
     ],
     care: 'Cold gentle wash; warm steam.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
-    pairWithIds: ['gd-obsidian-medallion', 'gd-camel-overcoat', 'ml-structured-silk-set'],
+    pairWithIds: ['gd-obsidian-medallion', 'gd-camel-overcoat', 'ml-ivory-wrap-set'],
   },
   {
     id: 'gd-plum-ruffle-maxi',
@@ -505,85 +505,93 @@ export const PRODUCTS: Product[] = [
   },
 
   /* =========================================================
-     SECTION 02 — SERENITY BY MALEESHA (THE LINEN & SILK EDIT)
+     SECTION 02 — SERENITY BY MALEESHA (THE COASTAL RESORT EDIT)
      ========================================================= */
   {
-    id: 'ml-ivory-linen-maxi',
-    slug: 'ivory-linen-maxi-dress-by-maleesha',
-    name: 'Ivory Washed-Linen Maxi Dress',
+    id: 'ml-azure-floral-coord',
+    slug: 'azure-botanical-corset-mini-coord-by-maleesha',
+    name: 'Azure Botanical Corset & Slit Mini Set',
     maison: 'maleesha',
     maisonLabel: 'Serenity by Maleesha',
-    category: 'Linen & Silk',
-    edit: 'The Linen & Silk Edit',
-    fabric: '100% Organic Washed Linen',
-    colorName: 'Pure Alabaster Ivory',
-    swatches: ['#FAF7F0', '#EBE3D5', '#DFCBB2'],
-    silhouette: 'Minimalist Bias-Drape Maxi Dress',
+    category: 'Coastal Resort',
+    edit: 'The Coastal Resort Edit',
+    fabric: 'Crisp Breathable Botanical-Print Cotton Poplin',
+    colorName: 'Sky Azure & Soft Ivory',
+    swatches: ['#7DC4EB', '#FAF8F4', '#4B99C8'],
+    silhouette: 'Tie-Front Bustier Crop & High-Waist Slit Mini Skirt',
     badge: 'By Maleesha',
-    image: '/images/maleesha-ivory-maxi.jpg',
-    gallery: ['/images/maleesha-ivory-maxi.jpg', '/images/atelier-linen-macro.jpg'],
+    image: '/images/maleesha-azure-full.jpg',
+    gallery: ['/images/maleesha-azure-full.jpg', '/images/maleesha-azure-detail.jpg'],
     description:
-      'An effortless study in romantic minimalism. Cut from sun-softened organic ivory linen with a delicate V-neckline, slender straps, and a fluid full-length A-line sweep crafted for warm coastal days.',
+      'Sun-drenched coastal romance in painterly sky-blue and ivory botanical toile. Features a sculpted sweetheart tie-front bustier bodice with structured straps paired with a tailored high-waist mini skirt finished with a delicate front slit.',
     craftNotes: [
-      '100% breathable washed organic linen with natural slub texture',
-      'Delicate minimalist straps and clean French-seamed interior finishing',
-      'Made-to-order length customization available through our atelier',
+      'Structured sweetheart bustier crop with adjustable center tie detail',
+      'Tailored high-waist botanical mini skirt with subtle front hem slit',
+      'Crafted from breathable warm-weather cotton poplin for island escapes',
     ],
-    care: 'Cold gentle hand wash or dry clean; steam while slightly damp.',
+    care: 'Cold gentle hand wash; cool steam on reverse.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
-    pairWithIds: ['ml-pleated-champagne-midi', 'ml-structured-silk-set', 'gd-champagne-zari-set'],
+    pairWithIds: ['ml-blush-toile-slip', 'ml-ivory-wrap-set'],
   },
   {
-    id: 'ml-pleated-champagne-midi',
-    slug: 'pleated-champagne-midi-skirt-silk-ensemble',
-    name: 'Pleated Champagne Silk Midi Ensemble',
+    id: 'ml-blush-toile-slip',
+    slug: 'blush-rose-toile-lace-trim-coastal-slip-midi',
+    name: 'Blush Rose Toile Lace-Trim Coastal Slip',
     maison: 'maleesha',
     maisonLabel: 'Serenity by Maleesha',
-    category: 'Linen & Silk',
-    edit: 'The Linen & Silk Edit',
-    fabric: 'Luminous Champagne Mulberry Silk',
-    colorName: 'Warm Champagne Mist',
-    swatches: ['#E4D2BA', '#F5EFE6', '#B5945B'],
-    silhouette: 'Knife-Pleated Midi Skirt & Relaxed Silk Shirt',
+    category: 'Coastal Resort',
+    edit: 'The Coastal Resort Edit',
+    fabric: 'Soft Woven Floral Toile with Delicate Eyelash Lace',
+    colorName: 'Pastel Blush Rose & Pure Ivory',
+    swatches: ['#F6B8D0', '#FCF9F6', '#E58FB1'],
+    silhouette: 'Body-Skimming Sweetheart Lace-Trim Midi Slip Dress',
     badge: 'By Maleesha',
-    image: '/images/maleesha-pleated-midi.jpg',
-    gallery: ['/images/maleesha-pleated-midi.jpg', '/images/hero-maleesha.jpg'],
-    description:
-      'Architectural sunlit knife pleats meet whisper-soft champagne silk. Designed as a serene tonal pairing that moves with quiet luminosity from afternoon galleries to candlelit dining.',
-    craftNotes: [
-      'Precision sunray knife-pleated midi skirt with concealed side zipper',
-      'Paired with a fluid tonal champagne silk shirt with mother-of-pearl buttons',
-      'Available as a coordinated two-piece set or individual separates on inquiry',
+    image: '/images/maleesha-blush-side.jpg',
+    gallery: [
+      '/images/maleesha-blush-side.jpg',
+      '/images/maleesha-blush-front.jpg',
+      '/images/maleesha-blush-back.jpg',
     ],
-    care: 'Dry clean only to preserve crisp pleating.',
+    description:
+      'Soft pastel rose botanicals meet effortless coastal elegance. This figure-skimming midi slip dress is framed by delicate scalloped white lace along the sweetheart bustline, slender straps, and a clean open-back profile.',
+    craftNotes: [
+      'Delicate white lace edging tracing the contoured sweetheart neckline',
+      'Slender rouleau shoulder straps with a graceful open-back coastal cut',
+      'Fluid midi length designed to move effortlessly from beachfront to sunset dinner',
+    ],
+    care: 'Cold gentle hand wash separately; lay flat or line dry in shade.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
-    pairWithIds: ['ml-ivory-linen-maxi', 'ml-structured-silk-set', 'gd-ivory-gold-set'],
+    pairWithIds: ['ml-azure-floral-coord', 'ml-ivory-wrap-set'],
   },
   {
-    id: 'ml-structured-silk-set',
-    slug: 'structured-silk-top-washed-linen-trousers',
-    name: 'Structured Silk Top & Linen Trouser Set',
+    id: 'ml-ivory-wrap-set',
+    slug: 'ivory-cross-wrap-crop-coastal-slate-trousers',
+    name: 'Ivory Cross-Wrap Top & Slate Trouser Set',
     maison: 'maleesha',
     maisonLabel: 'Serenity by Maleesha',
-    category: 'Linen & Silk',
-    edit: 'The Linen & Silk Edit',
-    fabric: 'Pearl-Lustre Silk & Tailored Flax Linen',
-    colorName: 'Pearl Champagne & Natural Oat',
-    swatches: ['#EFE6D8', '#D9CAB6', '#B5945B'],
-    silhouette: 'Draped Boat-Neck Silk Top & Relaxed Linen Trousers',
+    category: 'Coastal Resort',
+    edit: 'The Coastal Resort Edit',
+    fabric: 'Sculpted Double-Layered Jersey & Fluid Coastal Twill',
+    colorName: 'Pure Chalk Ivory & Coastal Slate Blue',
+    swatches: ['#FFFFFF', '#485B78', '#DFE3E8'],
+    silhouette: 'Crossover Draped Crop Top & High-Waist Wide-Leg Trousers',
     badge: 'By Maleesha',
-    image: '/images/maleesha-silk-top.jpg',
-    gallery: ['/images/maleesha-silk-top.jpg', '/images/atelier-linen-macro.jpg'],
-    description:
-      'Quiet-luxury tailoring stripped back to pure texture and proportion. A luminous short-sleeve champagne silk shell paired effortlessly with high-waisted wide-leg oat linen trousers.',
-    craftNotes: [
-      'Bias-cut pearl-champagne silk top with understated boat neckline',
-      'Tailored natural oat-linen wide-leg trousers with deep side pockets',
-      'Breathable resort-to-city capsule tailored to your preferred inseam',
+    image: '/images/maleesha-ivory-wrap-1.jpg',
+    gallery: [
+      '/images/maleesha-ivory-wrap-1.jpg',
+      '/images/maleesha-ivory-wrap-2.jpg',
+      '/images/maleesha-ivory-wrap-back.jpg',
     ],
-    care: 'Dry clean top; gentle cold wash or dry clean trousers.',
+    description:
+      'Clean coastal minimalism anchored in crisp contrast. A sculpted ivory crossover-front cropped top with wide architectural shoulder straps and crisscross back detail, styled with relaxed high-waisted slate-indigo wide-leg trousers.',
+    craftNotes: [
+      'Flattering ruched cross-wrap bodice in luminous chalk ivory',
+      'Architectural crisscross strap back designed for warm-weather polish',
+      'Paired with effortless high-waist slate-blue wide-leg coastal trousers (available together or separately)',
+    ],
+    care: 'Cold gentle wash; steam lightly.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
-    pairWithIds: ['ml-ivory-linen-maxi', 'ml-pleated-champagne-midi', 'gd-camel-overcoat'],
+    pairWithIds: ['ml-azure-floral-coord', 'ml-blush-toile-slip'],
   },
 ];
 

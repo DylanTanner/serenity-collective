@@ -39,15 +39,15 @@ const HERO_CHAPTERS: Record<
   maleesha: {
     chapterNum: '02 / 02',
     eyebrowLeft: 'SERENITY BY MALEESHA',
-    eyebrowRight: 'THE LINEN & SILK EDIT',
+    eyebrowRight: 'THE COASTAL RESORT EDIT',
     title: 'Romantic Minimalism.',
-    lead: 'Sculpted bias-cut ivory silks, washed organic linens, and sunray-pleated champagne silhouettes. Understated pieces conceived for sun-drenched shores, serene afternoons, and effortless coastal ease.',
+    lead: 'Sun-washed pastel toile slips, sculpted ivory cross-wrap separates, and azure botanical co-ords. Youthful, breezy coastal silhouettes crafted for warm island days and sunlit shoreline getaways.',
     ctaPrimary: 'Explore By Maleesha',
-    chapterLabel: 'WASHED LINEN & MULBERRY SILK',
-    image: '/images/hero-maleesha.jpg',
-    imageAlt: 'Serenity by Maleesha — Romantic Minimalism ivory silk campaign portrait',
+    chapterLabel: 'COASTAL CO-ORDS, SLIPS & RESORT SETS',
+    image: '/images/maleesha-ivory-wrap-1.jpg',
+    imageAlt: 'Serenity by Maleesha — Ivory Cross-Wrap Top & Slate Trouser Set coastal editorial',
     badgeOverline: 'Sister Label Capsule',
-    badgeTitle: 'The Linen & Silk Edit',
+    badgeTitle: 'The Coastal Resort Edit',
   },
 };
 

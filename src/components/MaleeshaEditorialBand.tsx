@@ -27,11 +27,11 @@ export function MaleeshaEditorialBand({
               Section 02 &nbsp;·&nbsp; Sister Atelier
             </span>
             <h2 id="maleesha-heading">Serenity by Maleesha</h2>
-            <div className="italic-sub">Romantic Minimalism — The Linen &amp; Silk Edit</div>
+            <div className="italic-sub">Romantic Minimalism — The Coastal Resort Edit</div>
             <p>
-              A whisper-quiet sister capsule celebrating pure washed organic ivory linen, sunray
-              champagne pleats, and bias-cut mulberry silk separates. Crafted to order with bespoke
-              length and fit consultations.
+              A sun-kissed sister capsule of azure botanical corset sets, blush rose lace-trimmed
+              slips, and crisp ivory cross-wrap resort separates—crafted to order with personal fit
+              guidance.
             </p>
             <div>
               <a href="#contact" className="btn btn-outline">
@@ -43,8 +43,8 @@ export function MaleeshaEditorialBand({
 
           <div className="maleesha-banner-media">
             <img
-              src="/images/hero-maleesha.jpg"
-              alt="Serenity by Maleesha — Romantic Minimalism Editorial"
+              src="/images/maleesha-azure-full.jpg"
+              alt="Serenity by Maleesha — Azure Botanical Corset & Slit Mini Set"
               loading="lazy"
             />
           </div>
