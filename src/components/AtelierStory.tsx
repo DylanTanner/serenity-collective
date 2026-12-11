@@ -8,15 +8,15 @@ export function AtelierStory() {
           <div className="atelier-mosaic">
             <div className="atelier-img-primary">
               <img
-                src="/images/prod-champagne-zari-flatlay.jpg"
-                alt="Serenity by Gayathri Dias — Champagne silk-linen zari kaftan collar and cuff craftsmanship"
+                src="/images/prod-sandstone-handloom.jpg"
+                alt="Serenity by Gayathri Dias — Detail defines elegance handloom weave and embroidery"
                 loading="lazy"
               />
             </div>
             <div className="atelier-img-secondary">
               <img
-                src="/images/prod-apricot-indochic-detail.jpg"
-                alt="Serenity by Gayathri Dias — Indo-Chic woven apricot and gold textile detail"
+                src="/images/prod-champagne-zari-flatlay.jpg"
+                alt="Serenity by Gayathri Dias — Champagne silk-linen zari kaftan collar and cuff craftsmanship"
                 loading="lazy"
               />
             </div>
@@ -32,9 +32,9 @@ export function AtelierStory() {
               sun-bleached restraint of <strong>Serenity by Maleesha</strong>.
             </p>
             <p>
-              From luminous champagne silk-linen woven with antique gold zari borders to fluid
-              liquid-satin colorblocks and hand-painted Sri Lankan heritage prints, every garment is
-              finished with boutique care—never mass-produced.
+              From luminous champagne silk-linen woven with antique gold zari borders to breathable
+              handloom embroidery, woven Indo-Chic motifs, and hand-painted Sri Lankan heritage
+              prints, every garment is finished with boutique care—never mass-produced.
             </p>
             <p>
               Because each piece is individually curated and available with bespoke length or fit

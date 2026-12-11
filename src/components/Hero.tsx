@@ -28,13 +28,13 @@ const HERO_CHAPTERS: Record<
     eyebrowLeft: 'SERENITY BY GAYATHRI DIAS',
     eyebrowRight: 'THE INAUGURAL EDIT',
     title: 'Elegance in Every Look.',
-    lead: 'An effortless study in fluid drape and quiet luxury. Hand-finished silk-linen kaftans, radiant zari borders, colorblock satins, and artisanal Indo-Chic silhouettes tailored from our Madiwela atelier.',
+    lead: 'An effortless study in fluid drape and quiet luxury. Woven Indo-Chic jacquards, handloom kaftans, radiant zari borders, and art-inspired silhouettes tailored from our Madiwela atelier.',
     ctaPrimary: 'Discover the Collection',
-    chapterLabel: 'KAFTANS, SILK SETS & INDO-CHIC',
+    chapterLabel: 'INDO-CHIC, HANDLOOM & RESORT KAFTANS',
     image: '/images/hero-gayathri.jpg',
-    imageAlt: 'Serenity by Gayathri Dias — Champagne silk-linen zari kaftan campaign portrait',
+    imageAlt: 'Serenity by Gayathri Dias — Apricot-Gold Indo-Chic Collection campaign portrait',
     badgeOverline: 'Flagship Campaign Look',
-    badgeTitle: 'Champagne Silk-Linen Zari Kaftan Set',
+    badgeTitle: 'Apricot-Gold Indo-Chic Collection',
   },
   maleesha: {
     chapterNum: '02 / 02',
@@ -42,7 +42,7 @@ const HERO_CHAPTERS: Record<
     eyebrowRight: 'THE COASTAL RESORT EDIT',
     title: 'Romantic Minimalism.',
     lead: 'Sun-washed Floral Split Thigh Cami Dresses, sculpted White Twist Front Strap Tops, and azure Floral Cami Top & Corset Skirt sets. Youthful, breezy coastal silhouettes crafted for warm island days and sunlit shoreline getaways.',
-    ctaPrimary: 'Explore By Maleesha',
+    ctaPrimary: '',
     chapterLabel: 'COASTAL CO-ORDS, SLIPS & RESORT SETS',
     image: '/images/maleesha-ivory-wrap-1.jpg',
     imageAlt: 'Serenity by Maleesha — White Twist Front Strap Top coastal editorial',
@@ -74,18 +74,20 @@ export function Hero({ activeMaison, onSelectMaison, onExploreCollection }: Hero
             <p className="hero-lead">{slide.lead}</p>
 
             <div className="hero-actions">
-              <button
-                type="button"
-                className="btn btn-outline"
-                onClick={() => onExploreCollection(activeMaison)}
-              >
-                {slide.ctaPrimary}
-              </button>
+              {activeMaison === 'gayathri' && slide.ctaPrimary && (
+                <button
+                  type="button"
+                  className="btn btn-outline"
+                  onClick={() => onExploreCollection(activeMaison)}
+                >
+                  {slide.ctaPrimary}
+                </button>
+              )}
               <a
                 href={orderHref}
                 target="_blank"
                 rel="noreferrer"
-                className="btn-text"
+                className={activeMaison === 'maleesha' ? 'btn btn-outline' : 'btn-text'}
               >
                 <MessageCircle size={15} strokeWidth={1.5} />
                 Contact to Place an Order

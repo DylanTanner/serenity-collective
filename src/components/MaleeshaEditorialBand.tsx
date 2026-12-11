@@ -6,6 +6,7 @@ interface MaleeshaEditorialBandProps {
   savedIds: string[];
   onToggleSave: (id: string) => void;
   onSelectProduct: (product: Product) => void;
+  showBanner?: boolean;
 }
 
 export function MaleeshaEditorialBand({
@@ -13,6 +14,7 @@ export function MaleeshaEditorialBand({
   savedIds,
   onToggleSave,
   onSelectProduct,
+  showBanner = true,
 }: MaleeshaEditorialBandProps) {
   return (
     <section
@@ -21,34 +23,48 @@ export function MaleeshaEditorialBand({
       aria-labelledby="maleesha-heading"
     >
       <div className="container">
-        <div className="maleesha-banner">
-          <div className="maleesha-banner-copy">
-            <span className="eyebrow eyebrow-gold">
-              Section 02 &nbsp;·&nbsp; Sister Atelier
-            </span>
-            <h2 id="maleesha-heading">Serenity by Maleesha</h2>
-            <div className="italic-sub">Romantic Minimalism — The Coastal Resort Edit</div>
-            <p>
-              A sun-kissed sister capsule featuring our Floral Cami Top &amp; Corset Skirt, Floral
-              Split Thigh Cami Dress, and White Twist Front Strap Top—crafted to order with personal
-              fit guidance.
-            </p>
-            <div>
-              <a href="#contact" className="btn btn-outline">
-                Inquire for Private Ordering
-                <ArrowRight size={14} strokeWidth={1.5} />
-              </a>
+        {showBanner ? (
+          <div className="maleesha-banner">
+            <div className="maleesha-banner-copy">
+              <span className="eyebrow eyebrow-gold">
+                Section 02 &nbsp;·&nbsp; Sister Atelier
+              </span>
+              <h2 id="maleesha-heading">Serenity by Maleesha</h2>
+              <div className="italic-sub">Romantic Minimalism — The Coastal Resort Edit</div>
+              <p>
+                A sun-kissed sister capsule featuring our Floral Cami Top &amp; Corset Skirt, Floral
+                Split Thigh Cami Dress, and White Twist Front Strap Top—crafted to order with personal
+                fit guidance.
+              </p>
+              <div>
+                <a href="#contact" className="btn btn-outline">
+                  Inquire for Private Ordering
+                  <ArrowRight size={14} strokeWidth={1.5} />
+                </a>
+              </div>
+            </div>
+
+            <div className="maleesha-banner-media">
+              <img
+                src="/images/maleesha-azure-full.jpg"
+                alt="Serenity by Maleesha — Floral Cami Top & Corset Skirt"
+                loading="lazy"
+              />
             </div>
           </div>
-
-          <div className="maleesha-banner-media">
-            <img
-              src="/images/maleesha-azure-full.jpg"
-              alt="Serenity by Maleesha — Floral Cami Top & Corset Skirt"
-              loading="lazy"
-            />
+        ) : (
+          <div className="collection-header">
+            <div className="collection-breadcrumb">
+              Section 02 &nbsp;/&nbsp; Serenity Collective &nbsp;/&nbsp; By Maleesha
+            </div>
+            <h2 id="maleesha-heading">Serenity by Maleesha</h2>
+            <div className="gold-divider" aria-hidden="true" />
+            <p>
+              The Coastal Resort Edit — all {products.length} signature silhouettes available for
+              private concierge ordering.
+            </p>
           </div>
-        </div>
+        )}
 
         <div className="product-grid">
           {products.map((product) => {

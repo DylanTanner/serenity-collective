@@ -72,8 +72,12 @@ export default function App() {
 
   const handleSelectMaison = (maison: MaisonId, shouldScroll = false) => {
     setActiveMaison(maison);
+    if (maison === 'maleesha') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
     if (shouldScroll) {
-      scrollToId(maison === 'gayathri' ? 'gayathri-collection' : 'maleesha-collection');
+      setTimeout(() => scrollToId('gayathri-collection'), 40);
     }
   };
 
@@ -81,7 +85,7 @@ export default function App() {
     setActiveMaison('gayathri');
     setSelectedCategory(cat);
     setSelectedEdit('All');
-    scrollToId('gayathri-collection');
+    setTimeout(() => scrollToId('gayathri-collection'), 40);
   };
 
   return (
@@ -100,27 +104,40 @@ export default function App() {
           onExploreCollection={(m) => handleSelectMaison(m, true)}
         />
 
-        <CuratedCategories onSelectCategory={handleSelectCategory} />
+        {activeMaison === 'gayathri' ? (
+          <>
+            <CuratedCategories onSelectCategory={handleSelectCategory} />
 
-        <CollectionShowcase
-          products={gayathriProducts}
-          selectedCategory={selectedCategory}
-          onCategoryChange={setSelectedCategory}
-          selectedEdit={selectedEdit}
-          onEditChange={setSelectedEdit}
-          searchQuery={searchQuery}
-          onSearchChange={setSearchQuery}
-          savedIds={savedIds}
-          onToggleSave={handleToggleSave}
-          onSelectProduct={setActiveProduct}
-        />
+            <CollectionShowcase
+              products={gayathriProducts}
+              selectedCategory={selectedCategory}
+              onCategoryChange={setSelectedCategory}
+              selectedEdit={selectedEdit}
+              onEditChange={setSelectedEdit}
+              searchQuery={searchQuery}
+              onSearchChange={setSearchQuery}
+              savedIds={savedIds}
+              onToggleSave={handleToggleSave}
+              onSelectProduct={setActiveProduct}
+            />
 
-        <MaleeshaEditorialBand
-          products={maleeshaProducts}
-          savedIds={savedIds}
-          onToggleSave={handleToggleSave}
-          onSelectProduct={setActiveProduct}
-        />
+            <MaleeshaEditorialBand
+              products={maleeshaProducts}
+              savedIds={savedIds}
+              onToggleSave={handleToggleSave}
+              onSelectProduct={setActiveProduct}
+              showBanner={true}
+            />
+          </>
+        ) : (
+          <MaleeshaEditorialBand
+            products={maleeshaProducts}
+            savedIds={savedIds}
+            onToggleSave={handleToggleSave}
+            onSelectProduct={setActiveProduct}
+            showBanner={false}
+          />
+        )}
 
         <AtelierStory />
 

@@ -56,7 +56,11 @@ export function Header({
               >
                 By Maleesha
               </button>
-              <a className="nav-link" href="#curated">
+              <a
+                className="nav-link"
+                href="#curated"
+                onClick={() => onSelectMaison('gayathri', false)}
+              >
                 The Edits
               </a>
             </nav>

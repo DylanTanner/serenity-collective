@@ -20,6 +20,7 @@ const GAYATHRI_CATEGORIES: ProductCategory[] = [
   'Two-Piece Sets',
   'Indo-Chic',
   'Outerwear',
+  'Trousers',
 ];
 
 export function CollectionShowcase({
@@ -62,9 +63,9 @@ export function CollectionShowcase({
           <h2 id="gd-collection-title" className="sr-only">Serenity by Gayathri Dias</h2>
           <div className="gold-divider" aria-hidden="true" />
           <p>
-            A curated house of luxury kaftans, shimmering tissue-gold sets, embroidered Indo-Chic
-            ensembles, and tailored overcoats. Every piece is made to order—contact our atelier
-            directly for personal sizing and availability.
+            A curated house of woven Indo-Chic couture, handloom kaftans, zari-bordered sets,
+            signature kaftan trousers, and tailored overcoats. Every piece is made to order—contact
+            our atelier directly for personal sizing and availability.
           </p>
         </div>
 
