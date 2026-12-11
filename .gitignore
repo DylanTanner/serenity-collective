@@ -6,3 +6,5 @@ dist/
 .env.*
 .wrangler/
 .netlify/
+__pycache__/
+*.pyc

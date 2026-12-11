@@ -1,0 +1,84 @@
+name: Daily Facebook Product Sync
+
+on:
+  schedule:
+    # Runs automatically every day at 04:00 UTC (9:30 AM Sri Lanka Time / IST)
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (inspect new FB posts without modifying the website)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+      max_new:
+        description: 'Maximum new products to publish in this run'
+        required: false
+        default: '5'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-fb-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-facebook:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install Tesseract OCR & Python imaging libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng fonts-noto-core python3-pil python3-numpy
+          which google-chrome || sudo apt-get install -y -qq chromium-browser
+
+      - name: Run Facebook Scraper, Auto-Rebrander & Maison Classifier
+        env:
+          FB_COOKIES_JSON: ${{ secrets.FB_COOKIES_JSON }}
+        run: |
+          DRY_FLAG=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          MAX_NEW="${{ github.event.inputs.max_new || '5' }}"
+          python3 scripts/fb-sync/sync_facebook.py --max-new "$MAX_NEW" $DRY_FLAG
+
+      - name: Check for new synced products
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain public/images src/data/synced-products.json scripts/fb-sync/state.json)" ]; then
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate production TypeScript & Vite build before publishing
+        if: steps.changes.outputs.has_changes == 'true'
+        run: |
+          npm ci
+          npm run build
+
+      - name: Commit and push new products (triggers Cloudflare Pages auto-deploy)
+        if: steps.changes.outputs.has_changes == 'true'
+        run: |
+          git config user.name "serenity-fb-bot[bot]"
+          git config user.email "bot@serenitycollective.shop"
+          git add public/images src/data/synced-products.json scripts/fb-sync/state.json
+          git commit -m "chore(fb-sync): publish latest rebranded Facebook product(s) [$(date -u +'%Y-%m-%d')]"
+          git push origin main

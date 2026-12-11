@@ -1,3 +1,5 @@
+import syncedProductsData from './synced-products.json';
+
 export type MaisonId = 'gayathri' | 'maleesha';
 
 export type ProductCategory =
@@ -86,7 +88,7 @@ export function buildPieceMailtoLink(product: Product, size: string, customNote?
   return `mailto:${ATELIER_CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
-export const PRODUCTS: Product[] = [
+const BASE_PRODUCTS: Product[] = [
   /* =========================================================
      SECTION 01 — SERENITY BY GAYATHRI DIAS (12 CURATED PIECES)
      ========================================================= */
@@ -498,6 +500,14 @@ export const PRODUCTS: Product[] = [
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Fit'],
     pairWithIds: ['ml-azure-floral-coord', 'ml-blush-toile-slip'],
   },
+];
+
+const SYNCED_PRODUCTS = (Array.isArray(syncedProductsData) ? syncedProductsData : []) as Product[];
+const BASE_IDS = new Set(BASE_PRODUCTS.map((p) => p.id));
+
+export const PRODUCTS: Product[] = [
+  ...SYNCED_PRODUCTS.filter((p) => !BASE_IDS.has(p.id)),
+  ...BASE_PRODUCTS,
 ];
 
 export const CURATED_CATEGORIES = [

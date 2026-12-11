@@ -41,9 +41,9 @@ const HERO_CHAPTERS: Record<
     eyebrowLeft: 'SERENITY BY MALEESHA',
     eyebrowRight: 'THE COASTAL RESORT EDIT',
     title: 'Romantic Minimalism.',
-    lead: 'Sun-washed Floral Split Thigh Cami Dresses, sculpted White Twist Front Strap Tops, and azure Floral Cami Top & Corset Skirt sets. Youthful, breezy coastal silhouettes crafted for warm island days and sunlit shoreline getaways.',
+    lead: 'Discover thoughtfully curated everyday essentials, from effortlessly chic matching sets to versatile casual pieces. Designed for comfort, simplicity and timeless style, each piece brings a little elegance to your everyday wardrobe.',
     ctaPrimary: '',
-    chapterLabel: 'COASTAL CO-ORDS, SLIPS & RESORT SETS',
+    chapterLabel: 'EVERYDAY ESSENTIALS, MATCHING SETS & CASUALS',
     image: '/images/maleesha-ivory-wrap-1.jpg',
     imageAlt: 'Serenity by Maleesha — White Twist Front Strap Top coastal editorial',
     badgeOverline: 'Sister Label Capsule',
@@ -125,7 +125,7 @@ export function Hero({ activeMaison, onSelectMaison, onExploreCollection }: Hero
             key={slide.image}
             src={slide.image}
             alt={slide.imageAlt}
-            className="hero-img"
+            className={`hero-img ${activeMaison === 'maleesha' ? 'hero-img--maleesha' : ''}`}
           />
           <div className="hero-media-badge">
             <span>{slide.badgeOverline}</span>

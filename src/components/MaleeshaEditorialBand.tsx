@@ -30,11 +30,11 @@ export function MaleeshaEditorialBand({
                 Section 02 &nbsp;·&nbsp; Sister Atelier
               </span>
               <h2 id="maleesha-heading">Serenity by Maleesha</h2>
-              <div className="italic-sub">Romantic Minimalism — The Coastal Resort Edit</div>
+              <div className="italic-sub">Romantic Minimalism — Everyday Essentials</div>
               <p>
-                A sun-kissed sister capsule featuring our Floral Cami Top &amp; Corset Skirt, Floral
-                Split Thigh Cami Dress, and White Twist Front Strap Top—crafted to order with personal
-                fit guidance.
+                Discover thoughtfully curated everyday essentials, from effortlessly chic matching
+                sets to versatile casual pieces. Designed for comfort, simplicity and timeless
+                style, each piece brings a little elegance to your everyday wardrobe.
               </p>
               <div>
                 <a href="#contact" className="btn btn-outline">
@@ -60,8 +60,9 @@ export function MaleeshaEditorialBand({
             <h2 id="maleesha-heading">Serenity by Maleesha</h2>
             <div className="gold-divider" aria-hidden="true" />
             <p>
-              The Coastal Resort Edit — all {products.length} signature silhouettes available for
-              private concierge ordering.
+              Discover thoughtfully curated everyday essentials, from effortlessly chic matching
+              sets to versatile casual pieces. Designed for comfort, simplicity and timeless style,
+              each piece brings a little elegance to your everyday wardrobe.
             </p>
           </div>
         )}
