@@ -16,6 +16,9 @@ export function Footer({ onSelectMaison, onSelectCategory }: FooterProps) {
               alt="SERENITY collective"
               className="footer-brand-logo"
             />
+            <span className="brand-tagline footer-brand-tagline">
+              By Gayathri Dias &amp; Maleesha · Elegance in Every Look
+            </span>
             <p className="footer-about">
               Luxury kaftans, hand-woven silk-linen sets, Indo-Chic couture, and romantic
               minimalist resortwear uniting <strong>Serenity by Gayathri Dias</strong> and{' '}

@@ -1654,7 +1654,12 @@ section[id] {
 .footer-brand-logo {
   height: 56px;
   width: auto;
-  margin-bottom: 1.15rem;
+  margin-bottom: 0.35rem;
+}
+
+.footer-brand-tagline {
+  display: block;
+  margin-bottom: 1.05rem;
 }
 
 .footer-about {
@@ -1812,6 +1817,19 @@ section[id] {
 
   .hero-media-badge {
     display: none;
+  }
+
+  .brand-tagline {
+    font-size: 0.78rem;
+    line-height: 1.35;
+  }
+
+  .brand-tagline-sep {
+    display: none;
+  }
+
+  .brand-tagline-motto {
+    display: block;
   }
 
   .product-grid {

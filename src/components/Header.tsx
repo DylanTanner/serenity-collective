@@ -89,9 +89,9 @@ export function Header({
                 className="brand-logo-img"
               />
               <span className="brand-tagline">
-                {activeMaison === 'gayathri'
-                  ? 'By Gayathri Dias · Elegance in Every Look'
-                  : 'By Maleesha · Romantic Minimalism'}
+                By Gayathri Dias &amp; Maleesha
+                <span className="brand-tagline-sep" aria-hidden="true"> · </span>
+                <span className="brand-tagline-motto">Elegance in Every Look</span>
               </span>
             </a>
 
