@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "gd-fb-01574253",
+    "slug": "english-us-01574253",
+    "name": "English US",
+    "maison": "gayathri",
+    "maisonLabel": "Serenity by Gayathri Dias",
+    "category": "Kaftans",
+    "edit": "Latest Atelier Arrival",
+    "fabric": "Curated Atelier Woven Blend",
+    "colorName": "Obsidian Black",
+    "swatches": [
+      "#000000",
+      "#A9784E",
+      "#473220"
+    ],
+    "silhouette": "Fluid Draped Signature Kaftan",
+    "badge": "New Arrival",
+    "image": "/images/fb-01574253-1.jpg",
+    "gallery": [
+      "/images/fb-01574253-1.jpg"
+    ],
+    "description": "A newly released latest atelier arrival silhouette from Serenity by Gayathri Dias in obsidian black, tailored in curated atelier woven blend from our Madiwela atelier.",
+    "craftNotes": [
+      "Small-batch latest atelier arrival craftsmanship from our Madiwela atelier",
+      "Tailored in curated atelier woven blend in obsidian black",
+      "Available to order via WhatsApp, boutique phone, or private appointment"
+    ],
+    "care": "Gentle cold hand wash or dry clean recommended. Steam lightly on reverse.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "Custom Fit"
+    ],
+    "pairWithIds": [
+      "gd-kaftan-trouser",
+      "gd-apricot-indochic",
+      "gd-champagne-zari-set"
+    ]
+  },
+  {
+    "id": "gd-fb-59574253",
+    "slug": "english-us-59574253",
+    "name": "English US",
+    "maison": "gayathri",
+    "maisonLabel": "Serenity by Gayathri Dias",
+    "category": "Kaftans",
+    "edit": "Latest Atelier Arrival",
+    "fabric": "Curated Atelier Woven Blend",
+    "colorName": "Obsidian Black",
+    "swatches": [
+      "#000000",
+      "#78A5B7",
+      "#FDEDE5"
+    ],
+    "silhouette": "Fluid Draped Signature Kaftan",
+    "badge": "New Arrival",
+    "image": "/images/fb-59574253-1.jpg",
+    "gallery": [
+      "/images/fb-59574253-1.jpg"
+    ],
+    "description": "A newly released latest atelier arrival silhouette from Serenity by Gayathri Dias in obsidian black, tailored in curated atelier woven blend from our Madiwela atelier.",
+    "craftNotes": [
+      "Small-batch latest atelier arrival craftsmanship from our Madiwela atelier",
+      "Tailored in curated atelier woven blend in obsidian black",
+      "Available to order via WhatsApp, boutique phone, or private appointment"
+    ],
+    "care": "Gentle cold hand wash or dry clean recommended. Steam lightly on reverse.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "Custom Fit"
+    ],
+    "pairWithIds": [
+      "gd-kaftan-trouser",
+      "gd-apricot-indochic",
+      "gd-champagne-zari-set"
+    ]
+  }
+]
